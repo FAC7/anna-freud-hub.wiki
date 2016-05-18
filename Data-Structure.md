@@ -1,5 +1,6 @@
 Possible data structure. I am unsure as to whether the users and the admins need passwords. Also not sure how we are going to verify which admin created which event so we can grant them authorisation to update it.
 
+```
 DB = {
   events: { 
     title: {  
@@ -46,3 +47,4 @@ DB = {
     ...
   }
 }
+```    
