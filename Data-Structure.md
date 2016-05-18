@@ -1,0 +1,48 @@
+Possible data structure. I am unsure as to whether the users and the admins need passwords. Also not sure how we are going to verify which admin created which event so we can grant them authorisation to update it.
+
+DB = {
+  events: { 
+    title: {  
+      title: 'string',
+      description: 'string',
+      address: 'string',
+      postCode: 'string',
+      time: 'number',
+      photoUrl: 'string',
+      attending: 'number',
+      categories: [ 'string', 'string', ... ]
+    },
+    title: {
+      ...
+    },
+    ... 
+  },
+  users: {
+    username: {
+      firstName: 'string',
+      lastName: 'string',
+      email: 'string',
+      DOB: 'number',
+      postCode: 'string',
+      interests: [ 'string', 'string', ... ],
+      eventsAttending: [ 'string', 'string', ... ]
+    },
+    username: {
+      ...
+    },
+    ... 
+  },
+  admin: {
+    username: {
+      firstName: 'string',
+      lastName: 'string',
+      email: 'string',
+      password: 'string',
+      eventsCreated: [ 'string', 'string', ... ]
+    },
+    username: {
+      ...
+    },
+    ...
+  }
+}
