@@ -33,15 +33,15 @@ DB = {
     },
     ... 
   },
-  adminId: {
-    username: {
+  admins: {
+    adminId: {
       firstName: 'string',
       lastName: 'string',
       email: 'string',
       password: 'string',
       eventsCreated: [ 'string', 'string', ... ]
     },
-    username: {
+    adminId: {
       ...
     },
     ...
