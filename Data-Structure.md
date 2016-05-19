@@ -3,32 +3,32 @@ Possible data structure. I am unsure as to whether the users and the admins need
 ```
 DB = {
   events: { 
-    title: {  
+    eventId: {  
       title: 'string',
       description: 'string',
       address: 'string',
       postCode: 'string',
       time: 'number',
       photoUrl: 'string',
-      attending: 'number',
+      attending: [ 'string', 'string', ... ], // userIds
       categories: [ 'string', 'string', ... ]
     },
-    title: {
+    eventId: {
       ...
     },
     ... 
   },
   users: {
-    username: {
+    userId: {
       firstName: 'string',
       lastName: 'string',
       email: 'string',
       DOB: 'number',
       postCode: 'string',
       interests: [ 'string', 'string', ... ],
-      eventsAttending: [ 'string', 'string', ... ]
+      eventsAttending: [ 'string', 'string', ... ] // eventId
     },
-    username: {
+    userId: {
       ...
     },
     ... 
