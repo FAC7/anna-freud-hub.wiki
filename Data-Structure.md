@@ -33,7 +33,7 @@ DB = {
     },
     ... 
   },
-  admin: {
+  adminId: {
     username: {
       firstName: 'string',
       lastName: 'string',
