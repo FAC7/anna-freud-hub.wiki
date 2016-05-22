@@ -9,7 +9,7 @@ DB = {
       address: 'string',
       postCode: 'string',
       time: 'number',
-      photoUrl: 'string',
+      imageUrl: 'string',
       attending: [ 'string', 'string', ... ], // userIds
       categories: [ 'string', 'string', ... ]
     },
