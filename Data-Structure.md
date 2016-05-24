@@ -26,7 +26,7 @@ DB = {
       DOB: 'number',
       postCode: 'string',
       interests: [ 'string', 'string', ... ],
-      eventsAttending: [ 'string', 'string', ... ] // eventId
+      ( eventsAttending: [ 'string', 'string', ... ] // eventId ) ----- not sure maybe remove?
     },
     userId: {
       ...
