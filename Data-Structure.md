@@ -8,6 +8,7 @@ DB = {
       description: 'string',
       address: 'string',
       postCode: 'string',
+      date: 'string', 
       time: 'number',
       imageUrl: 'string',
       creatorId: 'string',
