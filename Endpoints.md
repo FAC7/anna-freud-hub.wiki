@@ -6,8 +6,8 @@
 
 // routes:
 // events
-'/api/events/nhs/{userId}' // GET
-'/api/events/nhs/addEvent/{userId}' // POST
+'/api/events/nhs/{adminId}' // GET
+'/api/events/nhs/addEvent/{adminId}' // POST
 '/api/events/ysu/{userId}' // GET
 '/api/events/ysu/changeStatus/{eventId}/{userId}' //POST eventsDB (and ysUserDB?)
 
