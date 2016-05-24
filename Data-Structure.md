@@ -10,6 +10,10 @@ DB = {
       postCode: 'string',
       time: 'number',
       imageUrl: 'string',
+      creatorId: 'string',
+      creatorFirstName: 'string',
+      creatorLastName: 'string',
+      creatorEmail: 'string',
       attending: [ 'string', 'string', ... ], // userIds
       categories: [ 'string', 'string', ... ]
     },
