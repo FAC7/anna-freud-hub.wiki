@@ -8,6 +8,7 @@ DB = {
       description: 'string',
       address: 'string',
       postCode: 'string',
+      geoLocation: [ 'string', 'string' ]
       date: 'string', 
       time: 'number',
       imageUrl: 'string',
