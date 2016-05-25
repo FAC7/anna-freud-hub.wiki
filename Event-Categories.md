@@ -1,7 +1,7 @@
 These are the category names that can be attached to an event
 
 ```js
-var categories = [
+const categories = [
   'Fun Activites',
   'Youth Council',
   'Wellness',
