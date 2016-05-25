@@ -6,6 +6,7 @@
 
 // routes:
 // events
+'/api/events' //GET all events
 '/api/events/nhs/{adminId}' // GET
 '/api/events/nhs/addEvent/{adminId}' // POST
 '/api/events/ysu/{userId}' // GET
