@@ -10,7 +10,7 @@ DB = {
       postCode: 'string',
       geoLocation: [ 'string', 'string' ]
       date: 'string', 
-      time: 'number',
+      time: 'string',
       imageUrl: 'string',
       creatorId: 'string',
       creatorFirstName: 'string',
