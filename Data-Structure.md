@@ -17,7 +17,8 @@ DB = {
       creatorLastName: 'string',
       creatorEmail: 'string',
       attending: [ 'string', 'string', ... ], // userIds
-      categories: [ 'string', 'string', ... ]
+      categories: [ 'string', 'string', ... ],
+      eventId: 'string'
     },
     eventId: {
       ...
